@@ -1,6 +1,6 @@
 {
   "season": 51,
-  "revealedThrough": 8,
+  "revealedThrough": 9,
   "episodes": [
     {
       "num": 1,
@@ -65,13 +65,21 @@
       "title": "Load the Ark, Two by Two",
       "airDate": "2026-11-11",
       "exits": [
-        "Kristin Flickinger",
-        "Danny Kilby"
+        "Kristin Flickinger"
       ]
     },
     {
       "num": 9,
-      "airDate": "2026-11-18"
+      "title": "Wilder Than a Cat in a Bathtub",
+      "airDate": "2026-11-18",
+      "exits": [
+        "Danny Kilby",
+        "Lewis Kelly"
+      ]
+    },
+    {
+      "num": 10,
+      "airDate": "2026-11-25"
     }
   ],
   "phases": [
@@ -335,12 +343,34 @@
         "tovuto"
       ],
       "finish": "10th Voted Out 2nd Jury Member Day 15",
-      "exitEp": 8,
+      "exitEp": 9,
       "jury": true,
       "finalist": false,
       "winner": false,
       "words": "Wacky, chaotic, playful",
       "fact": ""
+    },
+    {
+      "name": "Lewis Kelly",
+      "slug": "lewis-kelly",
+      "displayName": "Lewis",
+      "age": 28,
+      "hometown": "Corozal, PR",
+      "job": "Farmer",
+      "photo": "img/castaways/lewis-kelly.jpg",
+      "tribes": [
+        "toka",
+        "toka",
+        "dina",
+        "tovuto"
+      ],
+      "finish": "Eliminated 3rd Jury Member Day 17",
+      "exitEp": 9,
+      "jury": true,
+      "finalist": false,
+      "winner": false,
+      "words": "Cheeky, devilish, charming",
+      "fact": "I feel I’m more intelligent than people take me for. I might sound a bit rough around the edges but on Survivor, every blunder, every mistake I make publicly is probably very thought out and deliberately executed move."
     },
     {
       "name": "Carter Krull",
@@ -451,28 +481,6 @@
       "winner": false,
       "words": "Curious, multifaceted, and passionate",
       "fact": "I once won most comedic mascot at mascot camp (yes, it's a thing). I was Webber the Bear!"
-    },
-    {
-      "name": "Lewis Kelly",
-      "slug": "lewis-kelly",
-      "displayName": "Lewis",
-      "age": 28,
-      "hometown": "Corozal, PR",
-      "job": "Farmer",
-      "photo": "img/castaways/lewis-kelly.jpg",
-      "tribes": [
-        "toka",
-        "toka",
-        "dina",
-        "tovuto"
-      ],
-      "finish": null,
-      "exitEp": null,
-      "jury": false,
-      "finalist": false,
-      "winner": false,
-      "words": "Cheeky, devilish, charming",
-      "fact": "I feel I’m more intelligent than people take me for. I might sound a bit rough around the edges but on Survivor, every blunder, every mistake I make publicly is probably very thought out and deliberately executed move."
     },
     {
       "name": "Maggie Nestor",
@@ -607,5 +615,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-12T06:58:34.282Z"
+  "updatedAt": "2026-11-19T02:33:45.407Z"
 }
