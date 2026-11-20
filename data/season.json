@@ -103,22 +103,22 @@
   "tribes": {
     "toka": {
       "name": "Toka",
-      "bg": "#FFE225",
+      "bg": "#efd302",
       "fg": "black"
     },
     "savu": {
       "name": "Savu",
-      "bg": "#5E306F",
+      "bg": "#652a70",
       "fg": "white"
     },
     "dina": {
       "name": "Dina",
-      "bg": "#F12650",
+      "bg": "#e50f43",
       "fg": "white"
     },
     "tovuto": {
       "name": "Tovuto",
-      "bg": "#0c41a6",
+      "bg": "#054da4",
       "fg": "white"
     }
   },
@@ -615,5 +615,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-19T02:33:45.407Z"
+  "updatedAt": "2026-11-20T19:10:54.845Z"
 }
