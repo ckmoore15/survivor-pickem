@@ -1,6 +1,6 @@
 {
   "season": 51,
-  "revealedThrough": 9,
+  "revealedThrough": 10,
   "episodes": [
     {
       "num": 1,
@@ -73,13 +73,22 @@
       "title": "Wilder Than a Cat in a Bathtub",
       "airDate": "2026-11-18",
       "exits": [
-        "Danny Kilby",
         "Lewis Kelly"
       ]
     },
     {
       "num": 10,
-      "airDate": "2026-11-25"
+      "title": "Sorting Hogs",
+      "airDate": "2026-11-25",
+      "exits": [
+        "Danny Kilby",
+        "Maggie Nestor",
+        "Carter Krull"
+      ]
+    },
+    {
+      "num": 11,
+      "airDate": "2026-12-02"
     }
   ],
   "phases": [
@@ -343,7 +352,7 @@
         "tovuto"
       ],
       "finish": "10th Voted Out 2nd Jury Member Day 15",
-      "exitEp": 9,
+      "exitEp": 10,
       "jury": true,
       "finalist": false,
       "winner": false,
@@ -373,6 +382,28 @@
       "fact": "I feel I’m more intelligent than people take me for. I might sound a bit rough around the edges but on Survivor, every blunder, every mistake I make publicly is probably very thought out and deliberately executed move."
     },
     {
+      "name": "Maggie Nestor",
+      "slug": "maggie-nestor",
+      "displayName": "Maggie",
+      "age": 40,
+      "hometown": "Charles Town, WV",
+      "job": "Farmer",
+      "photo": "img/castaways/maggie-nestor.jpg",
+      "tribes": [
+        "toka",
+        "toka",
+        "toka",
+        "tovuto"
+      ],
+      "finish": "11th Voted Out 4th Jury Member Day 18",
+      "exitEp": 10,
+      "jury": true,
+      "finalist": false,
+      "winner": false,
+      "words": "Joyful, intentional, redneck",
+      "fact": "I'm a mom of three AMAZING MARVELOUS children who merit me more love than I deserve."
+    },
+    {
       "name": "Carter Krull",
       "slug": "carter-krull",
       "displayName": "Carter",
@@ -386,9 +417,9 @@
         "toka",
         "tovuto"
       ],
-      "finish": null,
-      "exitEp": null,
-      "jury": false,
+      "finish": "12th Voted Out 5th Jury Member Day 19",
+      "exitEp": 10,
+      "jury": true,
       "finalist": false,
       "winner": false,
       "words": "Adventurous, competitive, determined",
@@ -483,28 +514,6 @@
       "fact": "I once won most comedic mascot at mascot camp (yes, it's a thing). I was Webber the Bear!"
     },
     {
-      "name": "Maggie Nestor",
-      "slug": "maggie-nestor",
-      "displayName": "Maggie",
-      "age": 40,
-      "hometown": "Charles Town, WV",
-      "job": "Farmer",
-      "photo": "img/castaways/maggie-nestor.jpg",
-      "tribes": [
-        "toka",
-        "toka",
-        "toka",
-        "tovuto"
-      ],
-      "finish": null,
-      "exitEp": null,
-      "jury": false,
-      "finalist": false,
-      "winner": false,
-      "words": "Joyful, intentional, redneck",
-      "fact": "I'm a mom of three AMAZING MARVELOUS children who merit me more love than I deserve."
-    },
-    {
       "name": "Mike Pinsky",
       "slug": "mike-pinsky",
       "displayName": "Mike",
@@ -594,7 +603,7 @@
       "castaway": "Carter Krull",
       "name": "Hidden Immunity Idol",
       "foundEp": 4,
-      "lostEp": null
+      "lostEp": 10
     },
     {
       "castaway": "Jelly Loblack",
@@ -615,5 +624,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-20T19:10:54.845Z"
+  "updatedAt": "2026-11-26T02:36:46.450Z"
 }
