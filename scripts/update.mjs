@@ -213,8 +213,9 @@ function parseEpisodes(guide) {
     const seg = parts[i + 1];
     const date = seg.match(new RegExp(`(${MONTHS.join('|')}) (\\d{1,2}), (\\d{4})`));
     const exits = [...seg.matchAll(/\{\{tribebox\|[a-z0-9 ]*\|([^{}<]+?)<br\s*\/?>\s*\(/gi)]
-      .map(m => m[1].trim())
-      .filter(n => !/^(tbd|tba)$/i.test(n));
+      .flatMap(m => cleanExitName(m[1]).split(/\s*(?:&amp;|&|,|\band\b)\s*/i))
+      .map(n => n.trim())
+      .filter(n => n && !/^(tbd|tba)$/i.test(n));
     episodes.push({
       code,
       num: Number(code.slice(-2)),
@@ -268,6 +269,15 @@ async function downloadImage(url, slug) {
   if (!res.ok) { console.warn(`Image failed ${res.status}: ${url}`); return null; }
   await fs.writeFile(dest, Buffer.from(await res.arrayBuffer()));
   return rel;
+}
+
+// "[[Danny Kilby|Kilby]]" -> "Kilby", strips bold/italic quotes and stray brackets.
+function cleanExitName(raw) {
+  return raw
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1')
+    .replace(/'{2,}/g, '')
+    .replace(/[\[\]"]/g, '')
+    .trim();
 }
 
 function matchesName(exitName, c) {
@@ -396,6 +406,7 @@ async function main() {
   }
   const urls = await imageUrls([...new Set(castaways.flatMap(c => [c.image, c.thumbFile]).filter(Boolean))]);
 
+  const prevCastaways = (await readJson('season.json', null))?.castaways || [];
   const out = [];
   for (const c of castaways) {
     const slug = slugify(c.name);
@@ -406,8 +417,11 @@ async function main() {
     let exitEp = null;
     if (c.finish) {
       const ep = episodes.find(e => e.exits.some(x => matchesName(x, c)));
-      exitEp = ep ? ep.num : revealedThrough;
-      if (!ep) console.warn(`Couldn't find exit episode for ${c.name} (${c.finish}); using ${exitEp}`);
+      // If the episode guide can't be matched, keep the episode we already recorded
+      // instead of sliding forward to the newest episode every week.
+      const known = prevCastaways.find(p => p.name === c.name)?.exitEp;
+      exitEp = ep ? ep.num : (known ?? revealedThrough);
+      if (!ep) console.warn(`⚠️ Couldn't find exit episode for ${c.name} (${c.finish}) in the episode guide; using ${exitEp}${known ? ' (previously recorded)' : ''}. Set it under "exits" in overrides.json if that's wrong.`);
     }
     const manual = overrides.exits?.[c.name];
     let finish = manual?.finish ?? c.finish;

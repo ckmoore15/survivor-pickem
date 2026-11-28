@@ -10,7 +10,11 @@
   ],
   "holdBackAfter": null,
   "confirmEpisodes": [],
-  "exits": {},
+  "exits": {
+    "Danny Kilby": {
+      "ep": 8
+    }
+  },
   "castaways": {},
   "revealTimes": {}
 }
