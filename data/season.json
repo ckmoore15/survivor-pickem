@@ -1,6 +1,6 @@
 {
   "season": 51,
-  "revealedThrough": 10,
+  "revealedThrough": 11,
   "episodes": [
     {
       "num": 1,
@@ -88,7 +88,15 @@
     },
     {
       "num": 11,
-      "airDate": "2026-12-02"
+      "title": "My Fangs Feel a Little Sharp Today",
+      "airDate": "2026-12-02",
+      "exits": [
+        "Cristian Chavez"
+      ]
+    },
+    {
+      "num": 12,
+      "airDate": "2026-12-09"
     }
   ],
   "phases": [
@@ -249,7 +257,7 @@
       "finalist": false,
       "winner": false,
       "words": "Outgoing, thoughtful, determined",
-      "fact": "I am Iranian \u2013 my dad came here when he was 18 and never went back. I hope to visit one day!"
+      "fact": "I am Iranian – my dad came here when he was 18 and never went back. I hope to visit one day!"
     },
     {
       "name": "Linnea Capobianco",
@@ -290,7 +298,7 @@
       "jury": false,
       "finalist": false,
       "winner": false,
-      "words": "Consistent\u2014 never too high or too low. I am a rock my family and friends know they can rely on. Anamoly [sic] \u2014 I am more than what meets the eye, I have a little edge I am different. Hustler \u2014 I will find a way to make it happen!",
+      "words": "Consistent— never too high or too low. I am a rock my family and friends know they can rely on. Anamoly [sic] — I am more than what meets the eye, I have a little edge I am different. Hustler — I will find a way to make it happen!",
       "fact": "Something you would never know by looking at me is that I used to play the violin. I was pretty good at it. It's funny because I'm not an artist, the arts were never my thing. But somehow, I ended up First Chair in my 6th grade orchestra."
     },
     {
@@ -379,7 +387,7 @@
       "finalist": false,
       "winner": false,
       "words": "Cheeky, devilish, charming",
-      "fact": "I feel I\u2019m more intelligent than people take me for. I might sound a bit rough around the edges but on Survivor, every blunder, every mistake I make publicly is probably very thought out and deliberately executed move."
+      "fact": "I feel I’m more intelligent than people take me for. I might sound a bit rough around the edges but on Survivor, every blunder, every mistake I make publicly is probably very thought out and deliberately executed move."
     },
     {
       "name": "Maggie Nestor",
@@ -423,7 +431,7 @@
       "finalist": false,
       "winner": false,
       "words": "Adventurous, competitive, determined",
-      "fact": "I can make a really weird whistling noise with the back of my throat \u2013 not sure why?"
+      "fact": "I can make a really weird whistling noise with the back of my throat – not sure why?"
     },
     {
       "name": "Cristian Chavez",
@@ -439,9 +447,9 @@
         "dina",
         "tovuto"
       ],
-      "finish": null,
-      "exitEp": null,
-      "jury": false,
+      "finish": "13th Voted Out 6th Jury Member Day 21",
+      "exitEp": 11,
+      "jury": true,
       "finalist": false,
       "winner": false,
       "words": "Fun, chaotic, loud",
@@ -585,7 +593,7 @@
       "castaway": "Devin Way",
       "name": "Extra Vote",
       "foundEp": 3,
-      "lostEp": null
+      "lostEp": 11
     },
     {
       "castaway": "Maggie Nestor",
@@ -624,5 +632,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-26T02:36:46.450Z"
+  "updatedAt": "2026-12-03T02:36:46.781Z"
 }
